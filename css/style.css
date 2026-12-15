@@ -572,6 +572,13 @@ address {
     object-fit: contain;
 }
 
+@media (min-width: 769px) {
+    .beer-label {
+        width: 100%;
+        height: 320px;
+    }
+}
+
 .beer-icon {
     width: 100px;
     height: 100px;
