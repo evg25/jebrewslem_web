@@ -20,15 +20,24 @@ const translations = {
         // Hero Section
         hero: {
             subtitle: 'Jebrewsalem',
-            headline: 'American Pale Ale for Bars',
+            headline: 'Craft beer for bars',
+            brewed: 'Brewed in Prague.',
+            inspired: 'Inspired by Israel.',
+            styles: 'Two styles',
+            quality: 'Consistent quality',
+            profit: 'Clear profit',
             btnTasting: 'Book a Tasting',
             btnExplore: 'Explore the Beer'
         },
         
         // Beer Section
         beer: {
-            title: 'AMERICAN PALE ALE',
-            subtitle: 'A light, refreshing, and easy-drinking craft beer<br>with a stable, proven recipe',
+            title: 'OUR BEER',
+            subtitle: 'A refreshing American Pale Ale and a malty Vienna Lager',
+            vienna: {
+                abv: '5.5%',
+                description: 'A Vienna-style lager with a rich malty character, gentle toasted notes and balanced hop bitterness.'
+            },
             btnPricing: 'View Pricing',
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
@@ -261,15 +270,24 @@ const translations = {
         // Hero Section
         hero: {
             subtitle: 'Jebrewsalem',
-            headline: 'American Pale Ale pro bary',
+            headline: 'Řemeslné pivo pro bary',
+            brewed: 'Vaříme v Praze.',
+            inspired: 'Inspirujeme se Izraelem.',
+            styles: 'Dva pivní styly',
+            quality: 'Stálá kvalita',
+            profit: 'Jasný zisk',
             btnTasting: 'Rezervovat degustaci',
             btnExplore: 'Prozkoumat pivo'
         },
         
         // Beer Section
         beer: {
-            title: 'AMERICAN PALE ALE',
-            subtitle: 'Lehké, osvěžující a snadno pitelné řemeslné pivo<br>se stabilním, prověřeným receptem',
+            title: 'NAŠE PIVO',
+            subtitle: 'Osvěžující American Pale Ale a sladový vídeňský ležák',
+            vienna: {
+                abv: '5,5 %',
+                description: 'Vídeňský ležák s plným sladovým charakterem, jemnými toastovými tóny a vyváženou chmelovou hořkostí.'
+            },
             btnPricing: 'Zobrazit ceny',
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
