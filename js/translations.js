@@ -42,7 +42,7 @@ const translations = {
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
             whereToBuy: 'WHERE TO BUY',
-            festivals: 'Featured at festivals:',
+            festivals: 'FEATURED AT FESTIVALS',
             facts: {
                 style: 'Style:',
                 styleValue: 'American Pale Ale',
@@ -292,7 +292,7 @@ const translations = {
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
             whereToBuy: 'KDE KOUPIT',
-            festivals: 'Na festivalech:',
+            festivals: 'NA FESTIVALECH',
             facts: {
                 style: 'Styl:',
                 styleValue: 'American Pale Ale',

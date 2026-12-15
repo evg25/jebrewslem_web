@@ -547,7 +547,7 @@ address {
     gap: var(--space-xl);
 }
 
-.beer-outlets {
+.beer-info {
     margin-top: var(--space-xl);
     padding: var(--space-lg);
     text-align: center;
@@ -556,7 +556,7 @@ address {
     border-radius: var(--border-radius);
 }
 
-.beer-outlets ul {
+.beer-info ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -565,13 +565,17 @@ address {
     list-style: none;
 }
 
+.beer-outlets {
+    margin-top: var(--space-2xl);
+}
+
 .beer-outlets a {
     color: inherit;
     text-decoration: underline;
 }
 
 @media (max-width: 768px) {
-    .beer-outlets ul {
+    .beer-info ul {
         flex-direction: column;
     }
 }
@@ -660,14 +664,6 @@ address {
     font-size: var(--font-size-base);
     line-height: 1.6;
     margin-bottom: var(--space-lg);
-}
-
-.beer-specs {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
-    padding-top: var(--space-md);
-    border-top: 2px solid var(--color-sand);
 }
 
 .spec {
