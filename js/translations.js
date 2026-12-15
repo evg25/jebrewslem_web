@@ -41,8 +41,8 @@ const translations = {
             btnPricing: 'View Pricing',
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
-            onTap: 'ALREADY ON TAP:',
-            festivals: 'Also featured at festivals:',
+            whereToBuy: 'WHERE TO BUY',
+            festivals: 'Featured at festivals:',
             facts: {
                 style: 'Style:',
                 styleValue: 'American Pale Ale',
@@ -291,8 +291,8 @@ const translations = {
             btnPricing: 'Zobrazit ceny',
             name: 'Jebrewsalem APA 12°',
             style: 'APA',
-            onTap: 'JIŽ NA ČEPU:',
-            festivals: 'Také na festivalech:',
+            whereToBuy: 'KDE KOUPIT',
+            festivals: 'Na festivalech:',
             facts: {
                 style: 'Styl:',
                 styleValue: 'American Pale Ale',
